@@ -1,1 +1,13 @@
-{"ok":null,"time":null,"lastSuccess":null,"history":[]}
+{
+  "time": "2026-12-02T14:56:21.523Z",
+  "ok": true,
+  "reason": "",
+  "lastSuccess": "2026-12-02T14:56:21.523Z",
+  "history": [
+    {
+      "time": "2026-12-02T14:56:21.523Z",
+      "ok": true,
+      "reason": ""
+    }
+  ]
+}
