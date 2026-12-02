@@ -1,0 +1,29 @@
+name: keepalive
+on:
+  schedule:
+    - cron: "0 12 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Ping ServiceNow
+        id: ping
+        run: node scripts/keepalive.mjs
+        env:
+          INSTANCE: ${{ secrets.INSTANCE }}
+          SN_USER: ${{ secrets.SN_USER }}
+          SN_PASS: ${{ secrets.SN_PASS }}
+      - name: Commit status (also keeps repo active so schedules aren't paused)
+        if: always()
+        run: |
+          git config user.name "keepalive-bot"
+          git config user.email "keepalive-bot@users.noreply.github.com"
+          git add docs/status.json
+          git commit -m "status update [skip ci]" || echo "nothing to commit"
+          git push

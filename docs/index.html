@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PDI Keepalive Status</title>
+<style>
+:root{--bg:#fff;--fg:#1a1a1a;--mut:#6b7280;--ok:#16a34a;--bad:#dc2626;--card:#f5f5f4}
+@media(prefers-color-scheme:dark){:root{--bg:#111;--fg:#eee;--mut:#9ca3af;--ok:#4ade80;--bad:#f87171;--card:#1c1c1c}}
+body{background:var(--bg);color:var(--fg);font:16px system-ui,sans-serif;margin:0;padding:24px 16px}
+main{max-width:560px;margin:0 auto}
+.card{background:var(--card);border-radius:12px;padding:20px;margin-bottom:16px}
+.big{font-size:28px;font-weight:700}.ok{color:var(--ok)}.bad{color:var(--bad)}.mut{color:var(--mut);font-size:14px}
+.bars{display:flex;gap:3px;margin-top:12px;flex-direction:row-reverse;justify-content:flex-end}
+.bars i{flex:1;height:28px;border-radius:3px;background:var(--mut);opacity:.3}
+.bars i.ok{background:var(--ok);opacity:1}.bars i.bad{background:var(--bad);opacity:1}
+</style></head><body><main>
+<h1>ServiceNow PDI keepalive</h1>
+<div class="card"><div id="state" class="big">Loading…</div><div id="meta" class="mut"></div></div>
+<div class="card"><div>Last 30 runs</div><div id="bars" class="bars"></div><div class="mut" style="margin-top:8px">Newest on the right</div></div>
+<script>
+fetch("status.json?"+Date.now()).then(r=>r.json()).then(s=>{
+  const st=document.getElementById("state");
+  if(s.ok===null){st.textContent="No runs yet";return}
+  st.textContent=s.ok?"Awake ✓":"Failing ✗"; st.className="big "+(s.ok?"ok":"bad");
+  const f=t=>t?new Date(t).toLocaleString():"never";
+  document.getElementById("meta").innerHTML="Last run: "+f(s.time)+"<br>Last success: "+f(s.lastSuccess)+(s.reason?"<br>"+s.reason:"");
+  document.getElementById("bars").innerHTML=s.history.map(h=>'<i class="'+(h.ok?"ok":"bad")+'" title="'+f(h.time)+'"></i>').join("");
+}).catch(()=>{document.getElementById("state").textContent="No data yet"});
+</script></main></body></html>
