@@ -1,5 +1,5 @@
 {
- "time": "2026-12-04T20:19:15.856Z",
+ "time": "2026-12-05T19:53:06.458Z",
  "ok": true,
  "reason": "",
  "trigger": "scheduled",
@@ -8,26 +8,55 @@
   {
    "name": "Users",
    "status": 200,
-   "ms": 282,
+   "ms": 270,
    "ok": true
   },
   {
    "name": "Incidents",
    "status": 200,
-   "ms": 161,
+   "ms": 163,
    "ok": true
   },
   {
    "name": "Properties",
    "status": 200,
-   "ms": 94,
+   "ms": 88,
    "ok": true
   }
  ],
- "avgMs": 179,
- "runUrl": "https://github.com/Krich5/snow-keepalive/actions/runs/47417347248",
- "lastSuccess": "2026-12-04T20:19:15.856Z",
+ "avgMs": 174,
+ "runUrl": "https://github.com/Krich5/snow-keepalive/actions/runs/47562130849",
+ "lastSuccess": "2026-12-05T19:53:06.458Z",
  "history": [
+  {
+   "time": "2026-12-05T19:53:06.458Z",
+   "ok": true,
+   "reason": "",
+   "trigger": "scheduled",
+   "user": "webex.integration",
+   "checks": [
+    {
+     "name": "Users",
+     "status": 200,
+     "ms": 270,
+     "ok": true
+    },
+    {
+     "name": "Incidents",
+     "status": 200,
+     "ms": 163,
+     "ok": true
+    },
+    {
+     "name": "Properties",
+     "status": 200,
+     "ms": 88,
+     "ok": true
+    }
+   ],
+   "avgMs": 174,
+   "runUrl": "https://github.com/Krich5/snow-keepalive/actions/runs/47562130849"
+  },
   {
    "time": "2026-12-04T20:19:15.856Z",
    "ok": true,
