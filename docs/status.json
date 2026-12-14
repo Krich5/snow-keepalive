@@ -1,33 +1,62 @@
 {
- "time": "2026-12-13T03:55:47.887Z",
- "ok": true,
- "reason": "",
+ "time": "2026-12-14T03:15:32.556Z",
+ "ok": false,
+ "reason": "Non-JSON response (instance may be hibernating)",
  "trigger": "scheduled",
  "user": "webex.integration",
  "checks": [
   {
    "name": "Users",
    "status": 200,
-   "ms": 298,
-   "ok": true
+   "ms": 179,
+   "ok": false
   },
   {
    "name": "Incidents",
    "status": 200,
-   "ms": 175,
-   "ok": true
+   "ms": 140,
+   "ok": false
   },
   {
    "name": "Properties",
    "status": 200,
-   "ms": 93,
-   "ok": true
+   "ms": 44,
+   "ok": false
   }
  ],
- "avgMs": 189,
- "runUrl": "https://github.com/Krich5/snow-keepalive/actions/runs/49063998998",
+ "avgMs": 121,
+ "runUrl": "https://github.com/Krich5/snow-keepalive/actions/runs/49204048425",
  "lastSuccess": "2026-12-13T03:55:47.887Z",
  "history": [
+  {
+   "time": "2026-12-14T03:15:32.556Z",
+   "ok": false,
+   "reason": "Non-JSON response (instance may be hibernating)",
+   "trigger": "scheduled",
+   "user": "webex.integration",
+   "checks": [
+    {
+     "name": "Users",
+     "status": 200,
+     "ms": 179,
+     "ok": false
+    },
+    {
+     "name": "Incidents",
+     "status": 200,
+     "ms": 140,
+     "ok": false
+    },
+    {
+     "name": "Properties",
+     "status": 200,
+     "ms": 44,
+     "ok": false
+    }
+   ],
+   "avgMs": 121,
+   "runUrl": "https://github.com/Krich5/snow-keepalive/actions/runs/49204048425"
+  },
   {
    "time": "2026-12-13T03:55:47.887Z",
    "ok": true,
