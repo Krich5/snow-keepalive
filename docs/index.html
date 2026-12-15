@@ -58,7 +58,7 @@ function load(){
 fetch("status.json?"+Date.now()).then(r=>r.json()).then(s=>{
   const st=$("state");
   if(s.ok===null){st.textContent="No runs yet";return}
-  st.textContent=s.ok?"Awake ✓":"Failing ✗"; st.className="big "+(s.ok?"ok":"bad");
+  st.textContent=s.ok?"Awake ✓":(s.hibernating?"Hibernating 💤":"Failing ✗"); st.className="big "+(s.ok?"ok":"bad");
   $("meta").innerHTML="Last login "+ago(s.time)+" ("+f(s.time)+")"+(s.reason?"<br><span class='bad'>"+s.reason+"</span>":"");
   const h=s.history, okc=h.filter(x=>x.ok).length;
   let streak=0;for(const x of h){if(x.ok)streak++;else break}
@@ -68,7 +68,7 @@ fetch("status.json?"+Date.now()).then(r=>r.json()).then(s=>{
     [ago(s.lastSuccess),"Last success"],[avgMs+" ms","Avg response"],[f(nextRun()).replace(/:\d\d /," "),"Next scheduled run"],[s.user||"–","Login user"]];
   $("stats").innerHTML=stats.map(x=>"<div class='stat'><b>"+x[0]+"</b><span>"+x[1]+"</span></div>").join("");
   $("bars").innerHTML=h.map(x=>'<i class="'+(x.ok?"ok":"bad")+'" title="'+f(x.time)+(x.ok?" — OK":" — "+x.reason)+'"></i>').join("");
-  $("checks").innerHTML="<tr><th>Endpoint</th><th>HTTP</th><th>Time</th></tr>"+(s.checks||[]).map(c=>
+  $("checks").innerHTML="<tr><th>Endpoint</th><th>Result</th><th>Time</th></tr>"+(s.checks||[]).map(c=>
     "<tr><td>"+c.name+"</td><td class='"+(c.ok?"ok":"bad")+"'>"+c.status+(c.ok?" ✓":" ✗")+"</td><td>"+c.ms+" ms</td></tr>").join("");
   $("runs").innerHTML="<tr><th>When</th><th>Result</th><th>Type</th><th>Avg</th><th></th></tr>"+h.slice(0,15).map(x=>
     "<tr><td>"+f(x.time)+"</td><td class='"+(x.ok?"ok":"bad")+"'>"+(x.ok?"Success":"Failed")+"</td><td><span class='pill'>"+(x.trigger||"manual")+"</span></td><td>"+(x.avgMs?x.avgMs+" ms":"–")+"</td><td>"+(x.runUrl?"<a href='"+x.runUrl+"' target='_blank' rel='noopener'>log</a>":"")+"</td></tr>").join("");
