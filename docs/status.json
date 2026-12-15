@@ -1,28 +1,52 @@
 {
- "time": "2026-12-15T09:31:04.579Z",
+ "time": "2026-12-15T12:56:13.009Z",
  "ok": false,
  "reason": "Login rejected (bad credentials or MFA)",
  "hibernating": false,
- "trigger": "scheduled",
+ "trigger": "manual",
  "user": "webex.integration",
  "checks": [
   {
    "name": "Instance awake",
    "status": "Awake",
-   "ms": 3428,
+   "ms": 1330,
    "ok": true
   },
   {
    "name": "UI login",
    "status": "Rejected",
-   "ms": 45020,
+   "ms": 45024,
    "ok": false
   }
  ],
- "avgMs": 24224,
- "runUrl": "https://github.com/Krich5/snow-keepalive/actions/runs/49508222159",
+ "avgMs": 23177,
+ "runUrl": "https://github.com/Krich5/snow-keepalive/actions/runs/49544792842",
  "lastSuccess": "2026-12-13T03:55:47.887Z",
  "history": [
+  {
+   "time": "2026-12-15T12:56:13.009Z",
+   "ok": false,
+   "reason": "Login rejected (bad credentials or MFA)",
+   "hibernating": false,
+   "trigger": "manual",
+   "user": "webex.integration",
+   "checks": [
+    {
+     "name": "Instance awake",
+     "status": "Awake",
+     "ms": 1330,
+     "ok": true
+    },
+    {
+     "name": "UI login",
+     "status": "Rejected",
+     "ms": 45024,
+     "ok": false
+    }
+   ],
+   "avgMs": 23177,
+   "runUrl": "https://github.com/Krich5/snow-keepalive/actions/runs/49544792842"
+  },
   {
    "time": "2026-12-15T09:31:04.579Z",
    "ok": false,
