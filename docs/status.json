@@ -1,5 +1,5 @@
 {
- "time": "2026-12-18T17:23:41.807Z",
+ "time": "2026-12-19T16:31:38.766Z",
  "ok": true,
  "reason": "",
  "hibernating": false,
@@ -9,32 +9,68 @@
   {
    "name": "Instance awake",
    "status": "Awake",
-   "ms": 923,
+   "ms": 1176,
    "ok": true
   },
   {
    "name": "UI login",
    "status": "Logged in",
-   "ms": 2206,
+   "ms": 2243,
    "ok": true
   },
   {
    "name": "Browse incidents",
    "status": "OK",
-   "ms": 429,
+   "ms": 527,
    "ok": true
   },
   {
    "name": "Browse users",
    "status": "OK",
-   "ms": 613,
+   "ms": 555,
    "ok": true
   }
  ],
- "avgMs": 1043,
- "runUrl": "https://github.com/Krich5/snow-keepalive/actions/runs/50348719016",
- "lastSuccess": "2026-12-18T17:23:41.807Z",
+ "avgMs": 1125,
+ "runUrl": "https://github.com/Krich5/snow-keepalive/actions/runs/50511448166",
+ "lastSuccess": "2026-12-19T16:31:38.766Z",
  "history": [
+  {
+   "time": "2026-12-19T16:31:38.766Z",
+   "ok": true,
+   "reason": "",
+   "hibernating": false,
+   "trigger": "scheduled",
+   "user": "admin",
+   "checks": [
+    {
+     "name": "Instance awake",
+     "status": "Awake",
+     "ms": 1176,
+     "ok": true
+    },
+    {
+     "name": "UI login",
+     "status": "Logged in",
+     "ms": 2243,
+     "ok": true
+    },
+    {
+     "name": "Browse incidents",
+     "status": "OK",
+     "ms": 527,
+     "ok": true
+    },
+    {
+     "name": "Browse users",
+     "status": "OK",
+     "ms": 555,
+     "ok": true
+    }
+   ],
+   "avgMs": 1125,
+   "runUrl": "https://github.com/Krich5/snow-keepalive/actions/runs/50511448166"
+  },
   {
    "time": "2026-12-18T17:23:41.807Z",
    "ok": true,
