@@ -1,40 +1,40 @@
 {
- "time": "2026-12-26T17:19:30.117Z",
- "ok": true,
- "reason": "",
- "hibernating": false,
+ "time": "2026-12-27T17:47:13.056Z",
+ "ok": false,
+ "reason": "Instance is hibernating — wake it at developer.servicenow.com",
+ "hibernating": true,
  "trigger": "scheduled",
  "user": "admin",
  "checks": [
   {
    "name": "Instance awake",
-   "status": "Awake",
-   "ms": 767,
-   "ok": true
-  },
-  {
-   "name": "UI login",
-   "status": "Logged in",
-   "ms": 2151,
-   "ok": true
-  },
-  {
-   "name": "Browse incidents",
-   "status": "OK",
-   "ms": 381,
-   "ok": true
-  },
-  {
-   "name": "Browse users",
-   "status": "OK",
-   "ms": 564,
-   "ok": true
+   "status": "Hibernating",
+   "ms": 238,
+   "ok": false
   }
  ],
- "avgMs": 966,
- "runUrl": "https://github.com/Krich5/snow-keepalive/actions/runs/51981490988",
+ "avgMs": 238,
+ "runUrl": "https://github.com/Krich5/snow-keepalive/actions/runs/52147355688",
  "lastSuccess": "2026-12-26T17:19:30.117Z",
  "history": [
+  {
+   "time": "2026-12-27T17:47:13.056Z",
+   "ok": false,
+   "reason": "Instance is hibernating — wake it at developer.servicenow.com",
+   "hibernating": true,
+   "trigger": "scheduled",
+   "user": "admin",
+   "checks": [
+    {
+     "name": "Instance awake",
+     "status": "Hibernating",
+     "ms": 238,
+     "ok": false
+    }
+   ],
+   "avgMs": 238,
+   "runUrl": "https://github.com/Krich5/snow-keepalive/actions/runs/52147355688"
+  },
   {
    "time": "2026-12-26T17:19:30.117Z",
    "ok": true,
